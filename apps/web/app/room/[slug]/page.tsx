@@ -464,14 +464,12 @@ export default function RoomPage() {
                       <div className="relative">
                         {/* Cursor arrow */}
                         <div
-                          className="h-0 w-0"
-                          style={{
-                            borderTop:
-                              "10px solid #111827",
-                            borderRight:
-                              "7px solid transparent",
-                          }}
-                        />
+  className="h-0 w-0"
+  style={{
+    borderTop: "10px solid #000000",
+    borderRight: "7px solid transparent",
+  }}
+/>
 
                         {/* User name */}
                         <div className="absolute left-2 top-2 whitespace-nowrap rounded bg-gray-900 px-2 py-1 text-xs font-medium text-white shadow">
